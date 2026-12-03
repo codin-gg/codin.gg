@@ -23,4 +23,268 @@
       "amazon": "#"
     }
   },
+  {
+    "title": "Test-Driven Development: By Example",
+    "author": "Kent Beck",
+    "category": "Agile & XP",
+    "rating": 5,
+    "notes": "Red, green, refactor. Once this loop clicks, writing production code without tests feels like flying blind.",
+    "image": "https://covers.openlibrary.org/b/isbn/9780321146533-M.jpg",
+    "readDate": "2015-04-12",
+    "affiliate": {
+      "amazon": "#"
+    }
+  },
+  {
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "category": "Craftsmanship",
+    "rating": 4,
+    "notes": "Code is read far more often than it is written. Even if you don't agree with every rigid rule, it builds the right instincts for naming, structure, and empathy for the next developer.",
+    "image": "https://covers.openlibrary.org/b/isbn/9780132350884-M.jpg",
+    "readDate": "2014-09-20",
+    "affiliate": {
+      "amazon": "#"
+    }
+  },
+  {
+    "title": "Refactoring to Patterns",
+    "author": "Joshua Kerievsky",
+    "category": "Craftsmanship",
+    "rating": 5,
+    "notes": "Don't force design patterns upfront. Let your architecture emerge naturally by refactoring toward simplicity.",
+    "image": "https://covers.openlibrary.org/b/isbn/9780321213358-M.jpg",
+    "readDate": "2016-11-10",
+    "affiliate": {
+      "amazon": "#"
+    }
+  },
+  {
+    "title": "Building Evolutionary Architectures",
+    "author": "Neal Ford, Rebecca Parsons, Patrick Kua",
+    "category": "Architecture",
+    "rating": 5,
+    "notes": "The only constant in software is change. This book gives you concrete fitness functions to keep systems evolvable instead of rotting into big balls of mud.",
+    "image": "https://covers.openlibrary.org/b/isbn/9781491986363-M.jpg",
+    "readDate": "2018-09-06",
+    "affiliate": {
+      "amazon": "#"
+    }
+  },
+  {
+    "title": "The Mythical Man-Month",
+    "author": "Frederick P. Brooks Jr.",
+    "category": "Engineering Culture",
+    "rating": 5,
+    "notes": "Published in 1975 and still devastatingly accurate. Adding more people to a late software project makes it later—protect conceptual integrity and keep teams small.",
+    "image": "https://covers.openlibrary.org/b/isbn/9780201835953-M.jpg",
+    "readDate": "2015-11-03",
+    "affiliate": {
+      "amazon": "#"
+    }
+  },
+  {
+    "title": "Peopleware: Productive Projects and Teams",
+    "author": "Tom DeMarco, Timothy Lister",
+    "category": "Engineering Culture",
+    "rating": 5,
+    "notes": "The major problems of our work are not so much technological as sociological. Protect deep focus, eliminate interruptions, and trust your engineers.",
+    "image": "https://covers.openlibrary.org/b/isbn/9780321934116-M.jpg",
+    "readDate": "2018-03-28",
+    "affiliate": {
+      "amazon": "#"
+    }
+  },
+  {
+    "title": "Slack",
+    "author": "Tom DeMarco",
+    "category": "Engineering Culture",
+    "rating": 5,
+    "notes": "Running a team at 100% utilization kills adaptability and causes burnout. You need breathing room to think, learn, and actually ship better software.",
+    "image": "https://covers.openlibrary.org/b/isbn/9780767907699-M.jpg",
+    "readDate": "2019-05-14",
+    "affiliate": {
+      "amazon": "#"
+    }
+  },
+  {
+    "title": "The Culture Code",
+    "author": "Daniel Coyle",
+    "category": "Engineering Culture",
+    "rating": 5,
+    "notes": "Great team culture isn't perks or ping-pong tables. It comes down to psychological safety, shared vulnerability, and clear purpose.",
+    "image": "https://covers.openlibrary.org/b/id/8825118-M.jpg",
+    "readDate": "2019-06-15",
+    "affiliate": {
+      "amazon": "#"
+    }
+  },
+  {
+    "title": "Reinventing Organizations",
+    "author": "Frederic Laloux",
+    "category": "Culture & Philosophy",
+    "rating": 5,
+    "notes": "Proof that companies don't need rigid top-down bureaucracy to scale. Self-management, wholeness, and evolutionary purpose actually work in the real world.",
+    "image": "https://covers.openlibrary.org/b/id/9159064-M.jpg",
+    "readDate": "2019-03-10",
+    "affiliate": {
+      "amazon": "#"
+    }
+  },
+  {
+    "title": "It Doesn't Have to Be Crazy at Work",
+    "author": "Jason Fried, David Heinemeier Hansson",
+    "category": "Culture & Philosophy",
+    "rating": 5,
+    "notes": "A manifesto for the calm company. Chaos, artificial urgency, and nonstop chat notifications are signs of broken management, not dedication.",
+    "image": "https://covers.openlibrary.org/b/id/11559087-M.jpg",
+    "readDate": "2019-02-18",
+    "affiliate": {
+      "amazon": "#"
+    }
+  },
+  {
+    "title": "Remote: Office Not Required",
+    "author": "Jason Fried, David Heinemeier Hansson",
+    "category": "Culture & Philosophy",
+    "rating": 5,
+    "notes": "Great engineering doesn't require sitting under the same fluorescent lights. Async communication and trust beat open-plan offices every time.",
+    "image": "https://covers.openlibrary.org/b/isbn/9780804137508-M.jpg",
+    "readDate": "2018-10-18",
+    "affiliate": {
+      "amazon": "#"
+    }
+  },
+  {
+    "title": "The Art of Agile Development",
+    "author": "James Shore, Shane Warden",
+    "category": "Agile & XP",
+    "rating": 5,
+    "notes": "One of the most practical guides to real Agile engineering—pairing, continuous integration, collective code ownership, and shipping value without theater.",
+    "image": "https://covers.openlibrary.org/b/isbn/9780596527679-M.jpg",
+    "readDate": "2016-06-22",
+    "affiliate": {
+      "amazon": "#"
+    }
+  },
+  {
+    "title": "Lean Software Development: An Agile Toolkit",
+    "author": "Mary Poppendieck, Tom Poppendieck",
+    "category": "Agile & XP",
+    "rating": 4,
+    "notes": "Eliminate waste, decide as late as possible, and deliver fast. A sharp lens for spotting processes that look busy but add zero value to the product.",
+    "image": "https://covers.openlibrary.org/b/isbn/9780321150783-M.jpg",
+    "readDate": "2017-03-11",
+    "affiliate": {
+      "amazon": "#"
+    }
+  },
+  {
+    "title": "Deep Work",
+    "author": "Cal Newport",
+    "category": "Culture & Philosophy",
+    "rating": 5,
+    "notes": "Uninterrupted concentration is a superpower in software engineering. Guard your calendar ruthlessly so you can solve hard problems.",
+    "image": "https://covers.openlibrary.org/b/isbn/9781455586691-M.jpg",
+    "readDate": "2018-10-18",
+    "affiliate": {
+      "amazon": "#"
+    }
+  },
+  {
+    "title": "The Secrets of Consulting",
+    "author": "Gerald M. Weinberg",
+    "category": "Consulting & Strategy",
+    "rating": 5,
+    "notes": "Timeless, witty wisdom on advising clients and navigating organizations. No matter how technical the problem looks, it is almost always a people problem.",
+    "image": "https://covers.openlibrary.org/b/isbn/9780932633019-M.jpg",
+    "readDate": "2019-08-09",
+    "affiliate": {
+      "amazon": "#"
+    }
+  },
+  {
+    "title": "The Goal",
+    "author": "Eliyahu M. Goldratt, Jeff Cox",
+    "category": "Systems Thinking",
+    "rating": 5,
+    "notes": "A business novel about bottlenecks and the Theory of Constraints that explains software delivery pipelines better than most software books.",
+    "image": "https://covers.openlibrary.org/b/isbn/9780884271789-M.jpg",
+    "readDate": "2018-06-04",
+    "affiliate": {
+      "amazon": "#"
+    }
+  },
+  {
+    "title": "JavaScript: The Good Parts",
+    "author": "Douglas Crockford",
+    "category": "Languages & Systems",
+    "rating": 5,
+    "notes": "Thin, sharp, and historically essential. It taught an entire generation how to ignore the footguns and respect the beauty hiding inside JavaScript.",
+    "image": "https://covers.openlibrary.org/b/isbn/9780596517748-M.jpg",
+    "readDate": "2017-05-31",
+    "affiliate": {
+      "amazon": "#"
+    }
+  },
+  {
+    "title": "Functional-Light JavaScript",
+    "author": "Kyle Simpson",
+    "category": "Languages & Systems",
+    "rating": 5,
+    "notes": "Pragmatic functional programming without getting buried in category theory jargon. Pure functions, immutability, and composition you can actually apply in production JS.",
+    "image": "https://images.manning.com/264/352/resize/book/e/8f8c65f-3031-42df-9ef3-88a37113d82c/Simpson_hires.png",
+    "readDate": "2018-02-25",
+    "affiliate": {
+      "amazon": "#"
+    }
+  },
+  {
+    "title": "Elixir in Action",
+    "author": "Saša Jurić",
+    "category": "Languages & Systems",
+    "rating": 5,
+    "notes": "Even if you don't ship Elixir in production, seeing how the BEAM handles concurrency, fault tolerance, and isolation will permanently upgrade how you design systems.",
+    "image": "https://covers.openlibrary.org/b/isbn/9781617295027-M.jpg",
+    "readDate": "2019-11-12",
+    "affiliate": {
+      "amazon": "#"
+    }
+  },
+  {
+    "title": "The Go Programming Language",
+    "author": "Alan A. A. Donovan, Brian W. Kernighan",
+    "category": "Languages & Systems",
+    "rating": 5,
+    "notes": "Clear, idiomatic, and zero fluff—just like the language itself. A masterclass in pragmatic systems programming.",
+    "image": "https://covers.openlibrary.org/b/isbn/9780134190440-M.jpg",
+    "readDate": "2018-03-28",
+    "affiliate": {
+      "amazon": "#"
+    }
+  },
+  {
+    "title": "Node.js Design Patterns",
+    "author": "Mario Casciaro, Luciano Mammino",
+    "category": "Languages & Systems",
+    "rating": 4,
+    "notes": "Goes far beyond framework tutorials to explain streams, async control flow, and modular architecture under the hood.",
+    "image": "https://covers.openlibrary.org/b/isbn/9781785885587-M.jpg",
+    "readDate": "2018-03-28",
+    "affiliate": {
+      "amazon": "#"
+    }
+  },
+  {
+    "title": "Let My People Go Surfing",
+    "author": "Yvon Chouinard",
+    "category": "Culture & Philosophy",
+    "rating": 5,
+    "notes": "Build a company around craftsmanship, autonomy, and long-term values instead of growth for growth's sake.",
+    "image": "https://covers.openlibrary.org/b/isbn/9780143109679-M.jpg",
+    "readDate": "2020-01-25",
+    "affiliate": {
+      "amazon": "#"
+    }
+  }
 ]
