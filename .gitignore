@@ -1,6 +1,5 @@
 node_modules/
 dist/
 doc/
-.parcel-cache/
 test-results/
 playwright-report/
