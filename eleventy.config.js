@@ -1,7 +1,7 @@
 export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy('src/*.css')
   eleventyConfig.addPassthroughCopy('src/*.js')
-  eleventyConfig.addPassthroughCopy('src/*.png')
+  eleventyConfig.addPassthroughCopy('src/*.svg')
   eleventyConfig.addPassthroughCopy('src/assets')
 
   return {
