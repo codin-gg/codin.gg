@@ -19,6 +19,7 @@ export default defineConfig({
   webServer: {
     command: 'node test/serve.js',
     url: 'http://127.0.0.1:4173/index.html',
+    timeout: 5000,
     reuseExistingServer: false
   }
 })

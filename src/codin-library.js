@@ -4,6 +4,7 @@ class CodinLibrary extends HTMLElement {
     this.attachShadow({ mode: 'open' })
     this.allBooks = []
     this.filteredBooks = []
+    this.activeCategory = 'all'
   }
 
   async connectedCallback () {
@@ -13,17 +14,18 @@ class CodinLibrary extends HTMLElement {
     this.shadowRoot.innerHTML = this.getStyles() + `
       <div class="toolbar">
         <input type="text" id="searchInput" placeholder="Search title, author, or category...">
-        <select id="sortSelect">
+        <select id="sortSelect" aria-label="Sort books">
           <option value="newest">Newest First</option>
           <option value="oldest">Oldest First</option>
           <option value="rating">Highest Rated</option>
         </select>
       </div>
+      <div id="categories" class="categories" role="tablist" aria-label="Book categories"></div>
       <div id="grid" class="grid"><p style="opacity: 0.5;">Loading library data...</p></div>
     `
 
-    this.shadowRoot.getElementById('searchInput').addEventListener('input', (e) => this.handleSearch(e))
-    this.shadowRoot.getElementById('sortSelect').addEventListener('change', (e) => this.handleSort(e))
+    this.shadowRoot.getElementById('searchInput').addEventListener('input', () => this.applyFilters())
+    this.shadowRoot.getElementById('sortSelect').addEventListener('change', () => this.applyFilters())
 
     if (embedded) {
       this.allBooks = JSON.parse(embedded.textContent || '[]')
@@ -36,24 +38,45 @@ class CodinLibrary extends HTMLElement {
       }
     }
 
-    this.filteredBooks = [...this.allBooks]
-    this.sortData('newest')
-    this.renderGrid()
+    this.renderCategories()
+    this.applyFilters()
   }
 
-  handleSearch (event) {
-    const query = event.target.value.toLowerCase()
-    this.filteredBooks = this.allBooks.filter(book =>
-      book.title.toLowerCase().includes(query) ||
-      book.author.toLowerCase().includes(query) ||
-      (book.category && book.category.toLowerCase().includes(query))
-    )
-    this.sortData(this.shadowRoot.getElementById('sortSelect').value)
-    this.renderGrid()
+  renderCategories () {
+    const container = this.shadowRoot.getElementById('categories')
+    const categories = [...new Set(this.allBooks.map((b) => b.category).filter(Boolean))]
+    if (categories.length === 0) return
+
+    const chips = ['all', ...categories]
+    container.innerHTML = chips.map((cat) => {
+      const label = cat === 'all' ? `All (${this.allBooks.length})` : cat
+      const active = this.activeCategory === cat ? ' active' : ''
+      return `<button type="button" class="chip${active}" data-category="${cat}">${label}</button>`
+    }).join('')
+
+    container.querySelectorAll('.chip').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        this.activeCategory = btn.dataset.category
+        this.renderCategories()
+        this.applyFilters()
+      })
+    })
   }
 
-  handleSort (event) {
-    this.sortData(event.target.value)
+  applyFilters () {
+    const query = this.shadowRoot.getElementById('searchInput').value.toLowerCase()
+    const sortMethod = this.shadowRoot.getElementById('sortSelect').value
+
+    this.filteredBooks = this.allBooks.filter((book) => {
+      const matchesCategory = this.activeCategory === 'all' || book.category === this.activeCategory
+      const matchesQuery =
+        book.title.toLowerCase().includes(query) ||
+        book.author.toLowerCase().includes(query) ||
+        (book.category && book.category.toLowerCase().includes(query))
+      return matchesCategory && matchesQuery
+    })
+
+    this.sortData(sortMethod)
     this.renderGrid()
   }
 
@@ -84,15 +107,21 @@ class CodinLibrary extends HTMLElement {
       return
     }
 
-    grid.innerHTML = this.filteredBooks.map(book => {
+    grid.innerHTML = this.filteredBooks.map((book) => {
+      const stars = book.rating ? '★'.repeat(book.rating) + '☆'.repeat(5 - book.rating) : ''
+      const amazonUrl = book?.affiliate?.amazon && book.affiliate.amazon !== '#' ? book.affiliate.amazon : null
       return `
         <div class="book-item">
           <img src="${book.image || 'data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs='}" alt="${book.title}" width="90" height="135" loading="lazy" decoding="async" class="book-cover" onerror="this.style.opacity='0.2'">
           <div class="book-info">
+            <div class="book-meta">
+              <span class="book-category">${book.category || 'Engineering'}</span>
+              ${stars ? `<span class="book-stars" aria-label="${book.rating} out of 5 stars">${stars}</span>` : ''}
+            </div>
             <h3 class="book-title">${book.title}</h3>
             <p class="book-author">by ${book.author}</p>
             ${book?.notes ? `<p class="book-notes">"${book.notes}"</p>` : ''}
-            ${book?.affiliate?.amazon ? `<a href="${book.affiliate.amazon}" target="_blank" rel="noopener noreferrer" class="book-link">View on Amazon ↗</a>` : ''}
+            ${amazonUrl ? `<a href="${amazonUrl}" target="_blank" rel="noopener noreferrer" class="book-link">View on Amazon ↗</a>` : ''}
           </div>
         </div>
       `
@@ -104,8 +133,7 @@ class CodinLibrary extends HTMLElement {
       <style>
         :host { display: block; color: var(--text-color, #2B3331); font-family: var(--font-main, sans-serif); }
 
-        /* Toolbar Styles */
-        .toolbar { display: flex; gap: 15px; margin-bottom: 30px; flex-wrap: wrap; }
+        .toolbar { display: flex; gap: 15px; margin-bottom: 16px; flex-wrap: wrap; }
         input, select {
           font-family: var(--font-sans); font-size: 0.85rem;
           background: transparent; border: 1px solid rgba(43, 51, 49, 0.2);
@@ -119,26 +147,77 @@ class CodinLibrary extends HTMLElement {
           appearance: none;
           -webkit-appearance: none;
           -moz-appearance: none;
-
           background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232B3331' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
           background-repeat: no-repeat;
           background-position: right 15px center;
           background-size: 14px;
-
           padding-right: 40px;
           cursor: pointer;
         }
 
-        /* Grid Styles */
+        .categories {
+          display: flex;
+          flex-wrap: wrap;
+          gap: 8px;
+          margin-bottom: 32px;
+        }
+
+        .chip {
+          font-family: var(--font-sans);
+          font-size: 0.72rem;
+          font-weight: 600;
+          letter-spacing: 0.04em;
+          text-transform: uppercase;
+          color: var(--text-muted, #6b7280);
+          background: rgba(43, 51, 49, 0.06);
+          border: 1px solid transparent;
+          border-radius: 100px;
+          padding: 5px 12px;
+          cursor: pointer;
+          transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+        }
+
+        .chip:hover {
+          color: var(--text-main, #1a1a1a);
+          background: rgba(43, 51, 49, 0.11);
+        }
+
+        .chip.active {
+          color: var(--text-main, #1a1a1a);
+          background: var(--accent, #f4d03f);
+          border-color: rgba(0, 0, 0, 0.06);
+        }
+
         .grid { display: flex; flex-direction: column; gap: 40px; }
         .book-item { display: flex; gap: 25px; align-items: flex-start; }
         .book-cover { width: 90px; height: 135px; object-fit: cover; border-radius: 3px; box-shadow: 0 4px 12px rgba(43, 51, 49, 0.15); background-color: rgba(43, 51, 49, 0.05); flex-shrink: 0; }
         .book-info { display: flex; flex-direction: column; }
-        .book-meta { font-family: var(--font-sans); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; opacity: 0.6; margin-bottom: 8px; }
+        .book-meta {
+          display: flex;
+          align-items: center;
+          gap: 10px;
+          font-family: var(--font-sans);
+          font-size: 0.72rem;
+          font-weight: 700;
+          text-transform: uppercase;
+          letter-spacing: 0.05em;
+          color: var(--text-muted, #6b7280);
+          margin-bottom: 6px;
+        }
+        .book-category {
+          background: rgba(43, 51, 49, 0.07);
+          padding: 2px 8px;
+          border-radius: 4px;
+        }
+        .book-stars {
+          color: #c89d12;
+          font-size: 0.85rem;
+          letter-spacing: 0.06em;
+        }
         .book-title { font-size: 1.25rem; font-weight: 700; margin: 0 0 4px 0; letter-spacing: -0.01em; }
         .book-author { font-size: 0.95rem; font-weight: 500; opacity: 0.8; margin: 0 0 12px 0; }
-        .book-notes { font-size: 0.95rem; line-height: 1.5; font-style: italic; opacity: 0.8; border-left: 2px solid var(--accent-yellow, #F4D03F); padding-left: 12px; margin: 0 0 15px 0; }
-        .book-link { font-family: var(--font-sans); font-size: 0.8rem; font-weight: 700; color: var(--text-color, #2B3331); text-decoration: none; align-self: flex-start; border-bottom: 2px solid var(--accent-yellow, #F4D03F); padding-bottom: 2px; transition: opacity 0.2s; }
+        .book-notes { font-size: 0.95rem; line-height: 1.5; font-style: italic; opacity: 0.8; border-left: 2px solid var(--accent-yellow, #F4D03F); padding-left: 12px; margin: 0; }
+        .book-link { font-family: var(--font-sans); font-size: 0.8rem; font-weight: 700; color: var(--text-color, #2B3331); text-decoration: none; align-self: flex-start; border-bottom: 2px solid var(--accent-yellow, #F4D03F); padding-bottom: 2px; margin-top: 15px; transition: opacity 0.2s; }
         .book-link:hover { opacity: 0.7; }
         @media (max-width: 600px) {
           .book-item { gap: 15px; }

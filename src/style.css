@@ -124,6 +124,7 @@ b {
 s,
 strike {
   text-decoration-thickness: 2px;
+  text-decoration-color: var(--red);
 }
 
 code {
@@ -358,7 +359,10 @@ main {
   width: 100%;
 }
 
-main,
+main {
+  padding: 28px 0 64px;
+}
+
 footer {
   padding: 28px 0;
 }
@@ -673,9 +677,15 @@ footer a {
   }
 
   .menu {
-    font-size: 0.75rem;
+    font-size: 0.8rem;
     width: 100%;
+    flex-wrap: wrap;
+    gap: 0.35rem 0.6rem;
     justify-content: space-between;
+  }
+
+  .menu a {
+    padding: 4px 0;
   }
 
   .marker {

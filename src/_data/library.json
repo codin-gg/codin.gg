@@ -6,10 +6,7 @@
     "rating": 5,
     "notes": "If you only read one book from this list, make it this one. It teaches you how to think like a professional engineer, not just a coder.",
     "image": "assets/covers/the-pragmatic-programmer.webp",
-    "readDate": "2021-07-15",
-    "affiliate": {
-      "amazon": "#"
-    }
+    "readDate": "2021-07-15"
   },
   {
     "title": "Extreme Programming Explained",
@@ -18,10 +15,7 @@
     "rating": 5,
     "notes": "Our entire operational philosophy comes from this book. Embrace Change. Stop doing useless enterprise meetings and focus on tight, high-quality development loops.",
     "image": "assets/covers/extreme-programming-explained.webp",
-    "readDate": "2013-10-05",
-    "affiliate": {
-      "amazon": "#"
-    }
+    "readDate": "2013-10-05"
   },
   {
     "title": "Test-Driven Development: By Example",
@@ -30,10 +24,7 @@
     "rating": 5,
     "notes": "Red, green, refactor. Once this loop clicks, writing production code without tests feels like flying blind.",
     "image": "assets/covers/test-driven-development-by-example.webp",
-    "readDate": "2015-04-12",
-    "affiliate": {
-      "amazon": "#"
-    }
+    "readDate": "2015-04-12"
   },
   {
     "title": "Clean Code",
@@ -42,10 +33,7 @@
     "rating": 4,
     "notes": "Code is read far more often than it is written. Even if you don't agree with every rigid rule, it builds the right instincts for naming, structure, and empathy for the next developer.",
     "image": "assets/covers/clean-code.webp",
-    "readDate": "2014-09-20",
-    "affiliate": {
-      "amazon": "#"
-    }
+    "readDate": "2014-09-20"
   },
   {
     "title": "Refactoring to Patterns",
@@ -54,10 +42,7 @@
     "rating": 5,
     "notes": "Don't force design patterns upfront. Let your architecture emerge naturally by refactoring toward simplicity.",
     "image": "assets/covers/refactoring-to-patterns.webp",
-    "readDate": "2016-11-10",
-    "affiliate": {
-      "amazon": "#"
-    }
+    "readDate": "2016-11-10"
   },
   {
     "title": "Building Evolutionary Architectures",
@@ -66,10 +51,7 @@
     "rating": 5,
     "notes": "The only constant in software is change. This book gives you concrete fitness functions to keep systems evolvable instead of rotting into big balls of mud.",
     "image": "assets/covers/building-evolutionary-architectures.webp",
-    "readDate": "2018-09-06",
-    "affiliate": {
-      "amazon": "#"
-    }
+    "readDate": "2018-09-06"
   },
   {
     "title": "The Mythical Man-Month",
@@ -78,10 +60,7 @@
     "rating": 5,
     "notes": "Published in 1975 and still devastatingly accurate. Adding more people to a late software project makes it later—protect conceptual integrity and keep teams small.",
     "image": "assets/covers/the-mythical-man-month.webp",
-    "readDate": "2015-11-03",
-    "affiliate": {
-      "amazon": "#"
-    }
+    "readDate": "2015-11-03"
   },
   {
     "title": "Peopleware: Productive Projects and Teams",
@@ -90,10 +69,7 @@
     "rating": 5,
     "notes": "The major problems of our work are not so much technological as sociological. Protect deep focus, eliminate interruptions, and trust your engineers.",
     "image": "assets/covers/peopleware-productive-projects-and-teams.webp",
-    "readDate": "2018-03-28",
-    "affiliate": {
-      "amazon": "#"
-    }
+    "readDate": "2018-03-28"
   },
   {
     "title": "Slack",
@@ -102,10 +78,7 @@
     "rating": 5,
     "notes": "Running a team at 100% utilization kills adaptability and causes burnout. You need breathing room to think, learn, and actually ship better software.",
     "image": "assets/covers/slack.webp",
-    "readDate": "2019-05-14",
-    "affiliate": {
-      "amazon": "#"
-    }
+    "readDate": "2019-05-14"
   },
   {
     "title": "The Culture Code",
@@ -114,10 +87,7 @@
     "rating": 5,
     "notes": "Great team culture isn't perks or ping-pong tables. It comes down to psychological safety, shared vulnerability, and clear purpose.",
     "image": "assets/covers/the-culture-code.webp",
-    "readDate": "2019-06-15",
-    "affiliate": {
-      "amazon": "#"
-    }
+    "readDate": "2019-06-15"
   },
   {
     "title": "Reinventing Organizations",
@@ -126,10 +96,7 @@
     "rating": 5,
     "notes": "Proof that companies don't need rigid top-down bureaucracy to scale. Self-management, wholeness, and evolutionary purpose actually work in the real world.",
     "image": "assets/covers/reinventing-organizations.webp",
-    "readDate": "2019-03-10",
-    "affiliate": {
-      "amazon": "#"
-    }
+    "readDate": "2019-03-10"
   },
   {
     "title": "It Doesn't Have to Be Crazy at Work",
@@ -138,10 +105,7 @@
     "rating": 5,
     "notes": "A manifesto for the calm company. Chaos, artificial urgency, and nonstop chat notifications are signs of broken management, not dedication.",
     "image": "assets/covers/it-doesn-t-have-to-be-crazy-at-work.webp",
-    "readDate": "2019-02-18",
-    "affiliate": {
-      "amazon": "#"
-    }
+    "readDate": "2019-02-18"
   },
   {
     "title": "Remote: Office Not Required",
@@ -150,10 +114,7 @@
     "rating": 5,
     "notes": "Great engineering doesn't require sitting under the same fluorescent lights. Async communication and trust beat open-plan offices every time.",
     "image": "assets/covers/remote-office-not-required.webp",
-    "readDate": "2018-10-18",
-    "affiliate": {
-      "amazon": "#"
-    }
+    "readDate": "2018-10-18"
   },
   {
     "title": "The Art of Agile Development",
@@ -162,10 +123,7 @@
     "rating": 5,
     "notes": "One of the most practical guides to real Agile engineering—pairing, continuous integration, collective code ownership, and shipping value without theater.",
     "image": "assets/covers/the-art-of-agile-development.webp",
-    "readDate": "2016-06-22",
-    "affiliate": {
-      "amazon": "#"
-    }
+    "readDate": "2016-06-22"
   },
   {
     "title": "Lean Software Development: An Agile Toolkit",
@@ -174,10 +132,7 @@
     "rating": 4,
     "notes": "Eliminate waste, decide as late as possible, and deliver fast. A sharp lens for spotting processes that look busy but add zero value to the product.",
     "image": "assets/covers/lean-software-development-an-agile-toolkit.webp",
-    "readDate": "2017-03-11",
-    "affiliate": {
-      "amazon": "#"
-    }
+    "readDate": "2017-03-11"
   },
   {
     "title": "Deep Work",
@@ -186,10 +141,7 @@
     "rating": 5,
     "notes": "Uninterrupted concentration is a superpower in software engineering. Guard your calendar ruthlessly so you can solve hard problems.",
     "image": "assets/covers/deep-work.webp",
-    "readDate": "2018-10-18",
-    "affiliate": {
-      "amazon": "#"
-    }
+    "readDate": "2018-10-18"
   },
   {
     "title": "The Secrets of Consulting",
@@ -198,10 +150,7 @@
     "rating": 5,
     "notes": "Timeless, witty wisdom on advising clients and navigating organizations. No matter how technical the problem looks, it is almost always a people problem.",
     "image": "assets/covers/the-secrets-of-consulting.webp",
-    "readDate": "2019-08-09",
-    "affiliate": {
-      "amazon": "#"
-    }
+    "readDate": "2019-08-09"
   },
   {
     "title": "The Goal",
@@ -210,10 +159,7 @@
     "rating": 5,
     "notes": "A business novel about bottlenecks and the Theory of Constraints that explains software delivery pipelines better than most software books.",
     "image": "assets/covers/the-goal.webp",
-    "readDate": "2018-06-04",
-    "affiliate": {
-      "amazon": "#"
-    }
+    "readDate": "2018-06-04"
   },
   {
     "title": "JavaScript: The Good Parts",
@@ -222,10 +168,7 @@
     "rating": 5,
     "notes": "Thin, sharp, and historically essential. It taught an entire generation how to ignore the footguns and respect the beauty hiding inside JavaScript.",
     "image": "assets/covers/javascript-the-good-parts.webp",
-    "readDate": "2017-05-31",
-    "affiliate": {
-      "amazon": "#"
-    }
+    "readDate": "2017-05-31"
   },
   {
     "title": "Functional-Light JavaScript",
@@ -234,10 +177,7 @@
     "rating": 5,
     "notes": "Pragmatic functional programming without getting buried in category theory jargon. Pure functions, immutability, and composition you can actually apply in production JS.",
     "image": "assets/covers/functional-light-javascript.webp",
-    "readDate": "2018-02-25",
-    "affiliate": {
-      "amazon": "#"
-    }
+    "readDate": "2018-02-25"
   },
   {
     "title": "Elixir in Action",
@@ -246,10 +186,7 @@
     "rating": 5,
     "notes": "Even if you don't ship Elixir in production, seeing how the BEAM handles concurrency, fault tolerance, and isolation will permanently upgrade how you design systems.",
     "image": "assets/covers/elixir-in-action.webp",
-    "readDate": "2019-11-12",
-    "affiliate": {
-      "amazon": "#"
-    }
+    "readDate": "2019-11-12"
   },
   {
     "title": "The Go Programming Language",
@@ -258,10 +195,7 @@
     "rating": 5,
     "notes": "Clear, idiomatic, and zero fluff—just like the language itself. A masterclass in pragmatic systems programming.",
     "image": "assets/covers/the-go-programming-language.webp",
-    "readDate": "2018-03-28",
-    "affiliate": {
-      "amazon": "#"
-    }
+    "readDate": "2018-03-28"
   },
   {
     "title": "Node.js Design Patterns",
@@ -270,10 +204,7 @@
     "rating": 4,
     "notes": "Goes far beyond framework tutorials to explain streams, async control flow, and modular architecture under the hood.",
     "image": "assets/covers/node-js-design-patterns.webp",
-    "readDate": "2018-03-28",
-    "affiliate": {
-      "amazon": "#"
-    }
+    "readDate": "2018-03-28"
   },
   {
     "title": "Let My People Go Surfing",
@@ -282,9 +213,6 @@
     "rating": 5,
     "notes": "Build a company around craftsmanship, autonomy, and long-term values instead of growth for growth's sake.",
     "image": "assets/covers/let-my-people-go-surfing.webp",
-    "readDate": "2020-01-25",
-    "affiliate": {
-      "amazon": "#"
-    }
+    "readDate": "2020-01-25"
   }
 ]

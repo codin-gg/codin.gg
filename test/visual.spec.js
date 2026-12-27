@@ -101,9 +101,16 @@ test('codin-library web component renders and filters books', async ({ page }) =
   await page.addInitScript(DETERMINISTIC_INIT)
   await page.goto('/library.html', { waitUntil: 'networkidle' })
 
+  await expect(page.locator('.menu a.active')).toHaveAttribute('aria-current', 'page')
+  await expect(page.locator('.menu a.active')).toHaveText('Library')
+
   const items = page.locator('codin-library').locator('.book-item')
   const initialCount = await items.count()
   expect(initialCount).toBeGreaterThan(0)
+
+  const xpChip = page.locator('codin-library').locator('.chip', { hasText: 'Agile & XP' })
+  await xpChip.click()
+  await expect(items).toHaveCount(4)
 
   const search = page.locator('codin-library').locator('#searchInput')
   await search.fill('Kent Beck')
