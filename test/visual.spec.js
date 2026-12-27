@@ -32,6 +32,26 @@ for (const { name, path } of PAGES) {
     await page.addInitScript(DETERMINISTIC_INIT)
     await page.goto(path, { waitUntil: 'networkidle' })
 
+    await page.evaluate(async () => {
+      const imgs = [
+        ...document.querySelectorAll('img'),
+        ...Array.from(document.querySelectorAll('*')).flatMap((el) =>
+          el.shadowRoot ? [...el.shadowRoot.querySelectorAll('img')] : []
+        )
+      ]
+      await Promise.all(
+        imgs.map((img) => {
+          img.loading = 'eager'
+          return img.complete
+            ? Promise.resolve()
+            : new Promise((resolve) => {
+              img.addEventListener('load', resolve, { once: true })
+              img.addEventListener('error', resolve, { once: true })
+            })
+        })
+      )
+    })
+
     await expect(page).toHaveScreenshot(`${name}.png`, {
       fullPage: true,
       animations: 'disabled',

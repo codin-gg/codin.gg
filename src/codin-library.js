@@ -87,12 +87,12 @@ class CodinLibrary extends HTMLElement {
     grid.innerHTML = this.filteredBooks.map(book => {
       return `
         <div class="book-item">
-          <img src="${book.image || 'data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs='}" alt="${book.title}" class="book-cover" onerror="this.style.opacity='0.2'">
+          <img src="${book.image || 'data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs='}" alt="${book.title}" width="90" height="135" loading="lazy" decoding="async" class="book-cover" onerror="this.style.opacity='0.2'">
           <div class="book-info">
             <h3 class="book-title">${book.title}</h3>
             <p class="book-author">by ${book.author}</p>
             ${book?.notes ? `<p class="book-notes">"${book.notes}"</p>` : ''}
-            ${book?.affiliate?.amazon ? `<a href="${book.affiliate.amazon}" target="_blank" class="book-link">View on Amazon ↗</a>` : ''}
+            ${book?.affiliate?.amazon ? `<a href="${book.affiliate.amazon}" target="_blank" rel="noopener noreferrer" class="book-link">View on Amazon ↗</a>` : ''}
           </div>
         </div>
       `

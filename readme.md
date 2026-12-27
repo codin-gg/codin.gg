@@ -1,8 +1,8 @@
 # CODIN.GG
 
-This is basically what makes the https://codin.gg website. It's all open source software, hosted on Github Pages and deployed automatically through Github Actions 🚀
+This is what powers the https://codin.gg website. It's all open source software, hosted on GitHub Pages and deployed automatically through GitHub Actions 🚀
 
-### Uses [parceljs](https://parceljs.org/) to build pages on the fly
+### Development with [Eleventy](https://www.11ty.dev/)
 
 ```bash
 npm install
@@ -10,9 +10,16 @@ npm start
 ```
 
 ### Build for production
+
 ```bash
 npm run build
 ls -ls dist/
+```
+
+### Visual regression & functional tests
+
+```bash
+npm test
 ```
 
 ---
