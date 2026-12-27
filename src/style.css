@@ -105,14 +105,8 @@ a {
 
 a.active,
 a:hover {
-  text-decoration-thickness: 2px;
   text-decoration-color: var(--text-main);
   color: var(--text-main);
-}
-
-a.active {
-  color: var(--text-muted);
-  text-decoration-color: var(--accent);
 }
 
 strong,
