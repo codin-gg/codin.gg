@@ -7,8 +7,8 @@
     "notes": "If you only read one book from this list, make it this one. It teaches you how to think like a professional engineer, not just a coder.",
     "image": "assets/covers/the-pragmatic-programmer.webp",
     "readDate": "2021-07-15",
-    "notes_it": "Se devi leggere un solo libro da questa lista, scegli questo. Ti insegna a ragionare da vero ingegnere professionista, non da semplice programmatore.",
-    "notes_de": "Wenn du nur ein einziges Buch von dieser Liste liest, dann dieses. Es zeigt dir, wie man als professioneller Software Engineer denkt und nicht nur Code tippt."
+    "notes_it": "Se devi scegliere un solo libro da tutta questa pagina, prendi questo. È il confine tra chi scrive codice a comando e chi fa davvero il mestiere dell'ingegnere.",
+    "notes_de": "Wenn du nur ein einziges Buch aus dieser Liste mitnimmst, dann dieses. Es macht den Unterschied zwischen reinem Code-Tippen und echtem Engineering-Handwerk."
   },
   {
     "title": "Extreme Programming Explained",
@@ -18,8 +18,8 @@
     "notes": "Our entire operational philosophy comes from this book. Embrace Change. Stop doing useless enterprise meetings and focus on tight, high-quality development loops.",
     "image": "assets/covers/extreme-programming-explained.webp",
     "readDate": "2013-10-05",
-    "notes_it": "Tutta la nostra filosofia operativa nasce da questo libro. Abbraccia il cambiamento. Basta riunioni aziendali inutili: concentrati su cicli di sviluppo rapidi e ad alta qualità.",
-    "notes_de": "Unsere gesamte Arbeitsweise stammt aus diesem Buch. Embrace Change. Schluss mit nutzlosen Enterprise-Meetings, voller Fokus auf kurze Entwicklungszyklen und höchste Qualität."
+    "notes_it": "Il nostro modo di lavorare viene dritto da qui. Accetta il cambiamento, taglia le riunioni inutili e punta tutto su cicli corti e codice scritto bene.",
+    "notes_de": "Hier steckt unsere halbe DNA drin: Wandel annehmen statt wegplanen, Schluss mit Meeting-Ballast, voller Fokus auf kurze Feedbackschleifen und sauberen Code."
   },
   {
     "title": "Test-Driven Development: By Example",
@@ -29,8 +29,8 @@
     "notes": "Red, green, refactor. Once this loop clicks, writing production code without tests feels like flying blind.",
     "image": "assets/covers/test-driven-development-by-example.webp",
     "readDate": "2015-04-12",
-    "notes_it": "Red, green, refactor. Una volta interiorizzato questo ciclo, scrivere codice in produzione senza test sembra come volare alla cieca.",
-    "notes_de": "Red, green, refactor. Sobald dieser Rhythmus sitzt, fühlt sich Produktionscode ohne Tests wie Blindflug an."
+    "notes_it": "Red, green, refactor. Quando quel ritmo ti entra nelle dita, andare in produzione senza test ti sembra come guidare di notte a fari spenti.",
+    "notes_de": "Red, green, refactor. Wenn dieser Takt einmal in Fleisch und Blut übergegangen ist, fühlt sich Produktionscode ohne Tests an wie Nachtfahrt ohne Licht."
   },
   {
     "title": "Clean Code",
@@ -40,8 +40,8 @@
     "notes": "Code is read far more often than it is written. Even if you don't agree with every rigid rule, it builds the right instincts for naming, structure, and empathy for the next developer.",
     "image": "assets/covers/clean-code.webp",
     "readDate": "2014-09-20",
-    "notes_it": "Il codice viene letto molto più spesso di quanto venga scritto. Anche senza condividere ogni regola alla lettera, costruisce il giusto istinto per nomi, struttura ed empatia verso chi verrà dopo.",
-    "notes_de": "Code wird weit häufiger gelesen als geschrieben. Selbst wenn man nicht jede starre Regel teilt, schärft es den Instinkt für Benennung, Struktur und Empathie gegenüber dem nächsten Entwickler."
+    "notes_it": "Il codice si legge dieci volte più di quanto si scriva. Anche senza prenderlo come un dogma, ti allena l'occhio per i nomi giusti, l'ordine e il rispetto per chi aprirà quel file dopo di te.",
+    "notes_de": "Code wird zehnmal häufiger gelesen als geschrieben. Man muss nicht jede Regel dogmatisch unterschreiben, aber es schult das Gespür für klare Namen, Struktur und Rücksicht auf den Nächsten im Repo."
   },
   {
     "title": "Refactoring to Patterns",
@@ -51,8 +51,8 @@
     "notes": "Don't force design patterns upfront. Let your architecture emerge naturally by refactoring toward simplicity.",
     "image": "assets/covers/refactoring-to-patterns.webp",
     "readDate": "2016-11-10",
-    "notes_it": "Non forzare i design pattern in anticipo. Lascia che l'architettura emerga in modo naturale attraverso il refactoring verso la semplicità.",
-    "notes_de": "Erzwinge Design Patterns nicht im Voraus. Lass Architektur organisch entstehen, indem du schrittweise in Richtung Einfachheit refactorst."
+    "notes_it": "I design pattern non si infilano a forza il primo giorno. Si fanno emergere un passo alla volta, ripulendo il codice verso la soluzione più semplice.",
+    "notes_de": "Design Patterns presst man nicht auf Verdacht am Tag eins ins System. Gute Architektur entsteht Schritt für Schritt beim Aufräumen in Richtung Einfachheit."
   },
   {
     "title": "Building Evolutionary Architectures",
@@ -62,8 +62,8 @@
     "notes": "The only constant in software is change. This book gives you concrete fitness functions to keep systems evolvable instead of rotting into big balls of mud.",
     "image": "assets/covers/building-evolutionary-architectures.webp",
     "readDate": "2018-09-06",
-    "notes_it": "L'unica costante nel software è il cambiamento. Questo libro fornisce fitness function concrete per mantenere i sistemi evolutivi invece di lasciarli degradare in grovigli ingestibili.",
-    "notes_de": "Die einzige Konstante in der Softwareentwicklung ist Veränderung. Dieses Buch liefert konkrete Fitness Functions, damit Systeme evolvierbar bleiben statt zum Big Ball of Mud zu verkommen."
+    "notes_it": "Nel software cambia tutto, sempre. Qui trovi strumenti concreti per far evolvere un'architettura nel tempo senza ritrovarti tra le mani il solito groviglio intoccabile.",
+    "notes_de": "In der Software bleibt nichts stehen. Das Buch liefert handfeste Leitplanken, damit Systeme über Jahre formbar bleiben, statt schleichend zu verrotten."
   },
   {
     "title": "The Mythical Man-Month",
@@ -73,8 +73,8 @@
     "notes": "Published in 1975 and still devastatingly accurate. Adding more people to a late software project makes it later—protect conceptual integrity and keep teams small.",
     "image": "assets/covers/the-mythical-man-month.webp",
     "readDate": "2015-11-03",
-    "notes_it": "Pubblicato nel 1975 e ancora terribilmente attuale. Aggiungere persone a un progetto software in ritardo lo farà arrivare ancora più tardi: proteggi l'integrità concettuale e mantieni piccoli i team.",
-    "notes_de": "1975 erschienen und bis heute treffsicher. Mehr Menschen auf ein verspätetes Softwareprojekt zu setzen, macht es nur noch später: schütze die konzeptionelle Integrität und halte Teams klein."
+    "notes_it": "Scritto nel 1975 e non è invecchiato di un giorno. Aggiungere sviluppatori a un progetto in ritardo lo farà solo arrivare più tardi: tieni piccoli i team e proteggi la coerenza del design.",
+    "notes_de": "Von 1975 und kein bisschen gealtert: Mehr Leute auf ein verspätetes Projekt zu werfen, macht es nur noch später. Kleine Teams und ein klarer Kopf schlagen jede Materialschlacht."
   },
   {
     "title": "Peopleware: Productive Projects and Teams",
@@ -84,8 +84,8 @@
     "notes": "The major problems of our work are not so much technological as sociological. Protect deep focus, eliminate interruptions, and trust your engineers.",
     "image": "assets/covers/peopleware-productive-projects-and-teams.webp",
     "readDate": "2018-03-28",
-    "notes_it": "I problemi principali del nostro lavoro non sono tanto tecnologici quanto sociologici. Proteggi la concentrazione profonda, elimina le interruzioni e dai fiducia ai tuoi ingegneri.",
-    "notes_de": "Die größten Probleme unserer Arbeit sind nicht technologischer, sondern soziologischer Natur. Schütze tiefen Fokus, beseitige Unterbrechungen und vertraue deinen Engineers."
+    "notes_it": "I veri blocchi nei progetti software raramente sono tecnici: sono quasi sempre umani. Difendi la concentrazione, spegni le interruzioni e fidati di chi costruisce.",
+    "notes_de": "Projekte scheitern selten an der Technik, fast immer an den Rahmenbedingungen. Ungestörter Fokus, Ruhe zum Denken und echtes Vertrauen ins Team sind durch nichts zu ersetzen."
   },
   {
     "title": "Slack",
@@ -95,8 +95,8 @@
     "notes": "Running a team at 100% utilization kills adaptability and causes burnout. You need breathing room to think, learn, and actually ship better software.",
     "image": "assets/covers/slack.webp",
     "readDate": "2019-05-14",
-    "notes_it": "Spingere un team al 100% di saturazione uccide la capacità di adattamento e porta al burnout. Serve margine di respiro per pensare, imparare e rilasciare software migliore.",
-    "notes_de": "Ein Team auf 100 Prozent Auslastung zu fahren, zerstört Anpassungsfähigkeit und führt direkt in den Burnout. Man braucht Freiraum zum Denken, Lernen und Bauen guter Software."
+    "notes_it": "Tenere un team spremuto al 100% azzera la lucidità e brucia le persone. Senza spazio di manovra non si migliora nulla e non si spedisce buon software.",
+    "notes_de": "Wer ein Team dauerhaft auf 100 Prozent Auslastung fährt, erstickt jede Beweglichkeit und verbrennt die Leute. Gutes Engineering braucht Luft zum Denken."
   },
   {
     "title": "The Culture Code",
@@ -106,8 +106,8 @@
     "notes": "Great team culture isn't perks or ping-pong tables. It comes down to psychological safety, shared vulnerability, and clear purpose.",
     "image": "assets/covers/the-culture-code.webp",
     "readDate": "2019-06-15",
-    "notes_it": "Una grande cultura di team non nasce da benefit o tavoli da ping-pong. Si fonda su sicurezza psicologica, vulnerabilità condivisa e uno scopo chiaro.",
-    "notes_de": "Starke Teamkultur entsteht nicht durch Obstkörbe oder Tischtennisplatten. Entscheidend sind psychologische Sicherheit, geteilte Offenheit und ein klares Ziel."
+    "notes_it": "La cultura di un team non c'entra nulla coi benefit o il biliardino in ufficio. Si regge su fiducia reciproca, parlar chiaro quando qualcosa si rompe e sapere dove si sta andando.",
+    "notes_de": "Gute Teamkultur hat nichts mit Kickertischen oder Gratis-Snacks zu tun. Es geht um psychologische Sicherheit, ehrliches Ansprechen von Fehlern und ein klares gemeinsames Ziel."
   },
   {
     "title": "Reinventing Organizations",
@@ -117,8 +117,8 @@
     "notes": "Proof that companies don't need rigid top-down bureaucracy to scale. Self-management, wholeness, and evolutionary purpose actually work in the real world.",
     "image": "assets/covers/reinventing-organizations.webp",
     "readDate": "2019-03-10",
-    "notes_it": "La dimostrazione che le aziende non hanno bisogno di rigide burocrazie top-down per crescere. Autogestione, integrità e scopo evolutivo funzionano davvero nel mondo reale.",
-    "notes_de": "Der Beweis, dass Unternehmen keine starre Top-down-Bürokratie brauchen, um zu wachsen. Selbstorganisation, Ganzheitlichkeit und ein sinnstiftender Zweck funktionieren in der Praxis."
+    "notes_it": "La prova concreta che per crescere non servono organigrammi rigidi e burocrazia a cascata. Autonomia e responsabilità diretta funzionano anche fuori dalla teoria.",
+    "notes_de": "Zeigt eindrucksvoll, dass wachsende Organisationen auch ohne starre Hierarchien und Kontrollwahn funktionieren, wenn Verantwortung und Selbstorganisation ernst gemeint sind."
   },
   {
     "title": "It Doesn't Have to Be Crazy at Work",
@@ -128,8 +128,8 @@
     "notes": "A manifesto for the calm company. Chaos, artificial urgency, and nonstop chat notifications are signs of broken management, not dedication.",
     "image": "assets/covers/it-doesn-t-have-to-be-crazy-at-work.webp",
     "readDate": "2019-02-18",
-    "notes_it": "Un manifesto per l'azienda serena. Caos, urgenze artificiali e notifiche continue in chat sono sintomi di una gestione rotta, non di dedizione.",
-    "notes_de": "Ein Manifest für das ruhige Unternehmen. Chaos, künstliche Dringlichkeit und endlose Chat-Benachrichtigungen sind Zeichen schlechter Führung, nicht von Hingabe."
+    "notes_it": "Contro la cultura dell'emergenza perenne. Se in azienda è tutto urgente e la chat lampeggia a ogni ora, non è passione: è disorganizzazione.",
+    "notes_de": "Ein klares Gegenprogramm zur Dauerhektik. Künstlicher Alarmismus, Überstunden-Kult und pausenloses Chat-Geblinke sind kein Zeichen von Leistung, sondern von schlechter Organisation."
   },
   {
     "title": "Remote: Office Not Required",
@@ -139,8 +139,8 @@
     "notes": "Great engineering doesn't require sitting under the same fluorescent lights. Async communication and trust beat open-plan offices every time.",
     "image": "assets/covers/remote-office-not-required.webp",
     "readDate": "2018-10-18",
-    "notes_it": "L'ottima ingegneria non richiede di sedersi sotto gli stessi neon. Comunicazione asincrona e fiducia battono gli open space ogni singola volta.",
-    "notes_de": "Exzellentes Engineering erfordert kein gemeinsames Großraumbüro unter Neonröhren. Asynchrone Kommunikation und Vertrauen schlagen Open-Plan-Offices jedes Mal."
+    "notes_it": "Non serve sedersi sotto gli stessi neon per costruire grandi sistemi. Scrivere bene in asincrono e darsi fiducia batte qualsiasi open space rumoroso.",
+    "notes_de": "Gute Software entsteht nicht dadurch, dass alle im selben lauten Großraumbüro sitzen. Klare asynchrone Kommunikation und Vertrauen schlagen Anwesenheitskontrolle jedes Mal."
   },
   {
     "title": "The Art of Agile Development",
@@ -150,8 +150,8 @@
     "notes": "One of the most practical guides to real Agile engineering—pairing, continuous integration, collective code ownership, and shipping value without theater.",
     "image": "assets/covers/the-art-of-agile-development.webp",
     "readDate": "2016-06-22",
-    "notes_it": "Una delle guide più concrete al vero sviluppo Agile: pair programming, integrazione continua, proprietà collettiva del codice e rilascio di valore senza teatro.",
-    "notes_de": "Einer der praxisnächsten Leitfäden für echtes Agile Engineering: Pairing, Continuous Integration, kollektive Code-Verantwortung und echte Wertschöpfung ohne Agilitäts-Theater."
+    "notes_it": "Uno dei pochi libri sull'Agile che parla davvero a chi programma: pairing, integrazione continua, codice condiviso e valore rilasciato senza teatrini.",
+    "notes_de": "Eines der wenigen Agile-Bücher mit echtem Tiefgang fürs Engineering: Pairing, Continuous Integration, gemeinsame Verantwortung am Code und liefern ohne Prozess-Theater."
   },
   {
     "title": "Lean Software Development: An Agile Toolkit",
@@ -161,8 +161,8 @@
     "notes": "Eliminate waste, decide as late as possible, and deliver fast. A sharp lens for spotting processes that look busy but add zero value to the product.",
     "image": "assets/covers/lean-software-development-an-agile-toolkit.webp",
     "readDate": "2017-03-11",
-    "notes_it": "Elimina gli sprechi, decidi il più tardi possibile e rilascia velocemente. Una lente nitida per individuare processi che sembrano produttivi ma non aggiungono alcun valore.",
-    "notes_de": "Verschwendung eliminieren, Entscheidungen so spät wie vernünftig möglich treffen und schnell liefern. Ein scharfer Blick auf Prozesse, die geschäftig wirken, aber keinen Produktwert schaffen."
+    "notes_it": "Taglia gli sprechi, rimanda le scelte irreversibili all'ultimo momento utile e spedisci presto. Ottimo antidoto contro i processi che fanno sembrare tutti impegnatissimi a vuoto.",
+    "notes_de": "Ballast weglassen, Entscheidungen erst treffen, wenn die Fakten auf dem Tisch liegen, und schnell ausliefern. Ein scharfes Werkzeug gegen Leerlauf, der nur nach Arbeit aussieht."
   },
   {
     "title": "Deep Work",
@@ -172,8 +172,8 @@
     "notes": "Uninterrupted concentration is a superpower in software engineering. Guard your calendar ruthlessly so you can solve hard problems.",
     "image": "assets/covers/deep-work.webp",
     "readDate": "2018-10-18",
-    "notes_it": "La concentrazione ininterrotta è un superpotere nell'ingegneria del software. Difendi il tuo calendario senza compromessi per poter risolvere problemi complessi.",
-    "notes_de": "Ununterbrochene Konzentration ist eine Superkraft im Software Engineering. Verteidige deinen Kalender konsequent, um wirklich harte Probleme zu lösen."
+    "notes_it": "Nel nostro mestiere saper restare concentrati per ore senza distrazioni vale oro. Se non difendi la tua agenda, qualcun altro la riempirà di riunioni.",
+    "notes_de": "Stundenlange, ungestörte Konzentration ist in unserem Beruf ein unfairer Vorteil. Wer seinen Kalender nicht aktiv verteidigt, löst am Ende keine schwierigen Probleme mehr."
   },
   {
     "title": "The Secrets of Consulting",
@@ -183,8 +183,8 @@
     "notes": "Timeless, witty wisdom on advising clients and navigating organizations. No matter how technical the problem looks, it is almost always a people problem.",
     "image": "assets/covers/the-secrets-of-consulting.webp",
     "readDate": "2019-08-09",
-    "notes_it": "Saggezza ironica e senza tempo sul consigliare clienti e muoversi nelle organizzazioni. Per quanto tecnico sembri un problema, quasi sempre è un problema umano.",
-    "notes_de": "Zeitlose, pointierte Weisheit über Beratung und Organisationen. Egal wie technisch ein Problem auf den ersten Blick wirkt: fast immer ist es ein Menschenproblem."
+    "notes_it": "Ironico, tagliente e verissimo. Quando ti chiamano per risolvere un guaio tecnico, nove volte su dieci sotto il cofano trovi un problema tra persone.",
+    "notes_de": "Trocken, witzig und zeitlos wahr: Egal wie technisch ein Problem beim Kunden auf den ersten Blick aussieht, unter der Haube ist es fast immer ein Menschenproblem."
   },
   {
     "title": "The Goal",
@@ -194,8 +194,8 @@
     "notes": "A business novel about bottlenecks and the Theory of Constraints that explains software delivery pipelines better than most software books.",
     "image": "assets/covers/the-goal.webp",
     "readDate": "2018-06-04",
-    "notes_it": "Un romanzo aziendale sui colli di bottiglia e sulla Teoria dei Vincoli che spiega le pipeline di delivery del software meglio della maggior parte dei libri di informatica.",
-    "notes_de": "Ein Wirtschaftsroman über Engpässe und die Theory of Constraints, der Software-Delivery-Pipelines besser erklärt als die meisten Fachbücher über Software."
+    "notes_it": "Un romanzo di fabbrica sui colli di bottiglia che spiega come scorre il lavoro in una pipeline software meglio di metà dei manuali di ingegneria.",
+    "notes_de": "Ein Roman über Engpässe in einer Fabrik, der den Fluss in Software-Delivery-Pipelines einleuchtender erklärt als die meisten Management-Bücher unserer Branche."
   },
   {
     "title": "JavaScript: The Good Parts",
@@ -205,8 +205,8 @@
     "notes": "Thin, sharp, and historically essential. It taught an entire generation how to ignore the footguns and respect the beauty hiding inside JavaScript.",
     "image": "assets/covers/javascript-the-good-parts.webp",
     "readDate": "2017-05-31",
-    "notes_it": "Essenziale, tagliente e storicamente fondamentale. Ha insegnato a un'intera generazione a evitare le trappole e a rispettare l'eleganza nascosta dentro JavaScript.",
-    "notes_de": "Schlank, präzise und historisch unverzichtbar. Es hat einer ganzen Generation beigebracht, die Fallstricke zu meiden und die elegante Essenz in JavaScript zu schätzen."
+    "notes_it": "Sottile, diretto e storico. Ha insegnato a una generazione intera a schivare le trappole di JavaScript e a tirarne fuori il nucleo davvero elegante.",
+    "notes_de": "Dünn, meinungsstark und ein Stück Web-Geschichte. Hat einer ganzen Generation gezeigt, wie man die Abgründe von JavaScript umschifft und seinen starken Kern nutzt."
   },
   {
     "title": "Functional-Light JavaScript",
@@ -216,8 +216,8 @@
     "notes": "Pragmatic functional programming without getting buried in category theory jargon. Pure functions, immutability, and composition you can actually apply in production JS.",
     "image": "assets/covers/functional-light-javascript.webp",
     "readDate": "2018-02-25",
-    "notes_it": "Programmazione funzionale pragmatica senza perdersi nel gergo della teoria delle categorie. Funzioni pure, immutabilità e composizione applicabili subito in produzione.",
-    "notes_de": "Pragmatische funktionale Programmierung ohne akademischen Kategorientheorie-Ballast. Reine Funktionen, Immutability und Komposition direkt für produktives JavaScript."
+    "notes_it": "Programmazione funzionale coi piedi per terra, senza perdersi in gergo accademico. Funzioni pure, dati immutabili e composizione da usare subito in produzione.",
+    "notes_de": "Funktionale Programmierung ohne akademische Nebelkerzen. Reine Funktionen, unveränderliche Daten und saubere Komposition direkt für den Alltag in JavaScript."
   },
   {
     "title": "Elixir in Action",
@@ -227,8 +227,8 @@
     "notes": "Even if you don't ship Elixir in production, seeing how the BEAM handles concurrency, fault tolerance, and isolation will permanently upgrade how you design systems.",
     "image": "assets/covers/elixir-in-action.webp",
     "readDate": "2019-11-12",
-    "notes_it": "Anche se non porti Elixir in produzione, capire come la BEAM gestisce concorrenza, tolleranza ai guasti e isolamento migliorerà per sempre il modo in cui progetti sistemi.",
-    "notes_de": "Selbst wenn du Elixir nicht produktiv einsetzt: zu verstehen, wie die BEAM Nebenläufigkeit, Fehlertoleranz und Isolation löst, hebt dein Systemdesign dauerhaft auf ein neues Niveau."
+    "notes_it": "Anche se non scriverai mai una riga di Elixir al lavoro, vedere come la BEAM tratta concorrenza, isolamento e guasti ti cambia la testa su come si progettano i sistemi.",
+    "notes_de": "Selbst wenn man Elixir nie in Produktion schickt: zu sehen, wie die BEAM Nebenläufigkeit, Isolation und Fehlerbehandlung löst, verändert den eigenen Blick auf Systemdesign dauerhaft."
   },
   {
     "title": "The Go Programming Language",
@@ -238,8 +238,8 @@
     "notes": "Clear, idiomatic, and zero fluff—just like the language itself. A masterclass in pragmatic systems programming.",
     "image": "assets/covers/the-go-programming-language.webp",
     "readDate": "2018-03-28",
-    "notes_it": "Chiaro, idiomatico e zero fronzoli, proprio come il linguaggio stesso. Una lezione magistrale di programmazione di sistema pragmatica.",
-    "notes_de": "Klar, idiomatisch und ohne jeden Ballast, genau wie die Sprache selbst. Ein Meisterstück über pragmatische Systemprogrammierung."
+    "notes_it": "Asciutto, limpido e senza una parola di troppo, identico al linguaggio che racconta. Come dovrebbe essere scritto ogni manuale tecnico.",
+    "notes_de": "Schnörkellos, präzise und ohne ein Gramm Fett, genau wie Go selbst. Ein Musterbeispiel dafür, wie gute Fachbücher für Systementwickler geschrieben sein sollten."
   },
   {
     "title": "Node.js Design Patterns",
@@ -249,8 +249,8 @@
     "notes": "Goes far beyond framework tutorials to explain streams, async control flow, and modular architecture under the hood.",
     "image": "assets/covers/node-js-design-patterns.webp",
     "readDate": "2018-03-28",
-    "notes_it": "Va ben oltre i tutorial sui framework per spiegare a fondo stream, controllo del flusso asincrono e architettura modulare sotto il cofano.",
-    "notes_de": "Geht weit über Framework-Tutorials hinaus und erklärt Streams, asynchronen Kontrollfluss und modulare Architektur tief unter der Haube."
+    "notes_it": "Molto più in profondità dei soliti tutorial: apre il cofano su stream, gestione dell'asincronia e architetture modulari serie in Node.js.",
+    "notes_de": "Steigt tief unter die Oberfläche gewöhnlicher Tutorials ein und zeigt fundiert, wie Streams, asynchrone Abläufe und saubere Modulstrukturen in Node.js wirklich greifen."
   },
   {
     "title": "Let My People Go Surfing",
@@ -260,7 +260,7 @@
     "notes": "Build a company around craftsmanship, autonomy, and long-term values instead of growth for growth's sake.",
     "image": "assets/covers/let-my-people-go-surfing.webp",
     "readDate": "2020-01-25",
-    "notes_it": "Costruisci un'azienda attorno a maestria artigianale, autonomia e valori di lungo periodo invece della crescita fine a se stessa.",
-    "notes_de": "Baue ein Unternehmen rund um Handwerkskunst, Autonomie und langfristige Werte statt Wachstum um des Wachstums willen."
+    "notes_it": "La storia di Patagonia dimostra che puoi costruire un'impresa solida puntando su qualità del lavoro, autonomia e visione lunga, invece di inseguire la crescita a tutti i costi.",
+    "notes_de": "Zeigt am Beispiel Patagonia, wie man ein gesundes Unternehmen auf Handwerk, Eigenverantwortung und Haltung baut, statt blindem Wachstum hinterherzurennen."
   }
 ]

@@ -13,7 +13,7 @@
     }
   },
   "it": {
-    "defaultDescription": "codin.gg - un collettivo su invito di ingegneri del software senior indipendenti che progettano software semplice, durevole e affidabile.",
+    "defaultDescription": "codin.gg - una cooperativa di professionisti indipendenti che sviluppa software semplice, solido e affidabile, senza la zavorra delle agenzie.",
     "logoAlt": "logo codin.gg",
     "nav": {
       "home": "Home",
@@ -26,7 +26,7 @@
     }
   },
   "de": {
-    "defaultDescription": "codin.gg - ein kuratiertes Kollektiv unabhängiger Senior Software Engineers für einfache, langlebige und zuverlässige Software.",
+    "defaultDescription": "codin.gg - ein Zusammenschluss unabhängiger Senior Engineers für einfache, beständige und verlässliche Software ohne Agentur-Wasserkopf.",
     "logoAlt": "codin.gg Logo",
     "nav": {
       "home": "Home",
