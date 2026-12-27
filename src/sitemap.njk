@@ -6,7 +6,7 @@ eleventyExcludeFromCollections: true
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 {%- for entry in collections.all %}
   <url>
-    <loc>https://codin.gg{{ '/' if entry.url == '/index.html' else entry.url }}</loc>
+    <loc>https://codin.gg{{ entry.url | replace('/index.html', '/') }}</loc>
   </url>
 {%- endfor %}
 </urlset>

@@ -116,3 +116,52 @@ test('codin-library web component renders and filters books', async ({ page }) =
   await search.fill('Kent Beck')
   await expect(items).toHaveCount(2)
 })
+
+test('i18n switcher navigates cleanly across EN, IT, and DE with localized library', async ({ page }) => {
+  await page.addInitScript(DETERMINISTIC_INIT)
+  await page.goto('/training.html', { waitUntil: 'networkidle' })
+
+  await page.locator('.lang a', { hasText: 'IT' }).click()
+  await expect(page).toHaveURL(/\/it\/training\.html$/)
+  await expect(page.locator('html')).toHaveAttribute('lang', 'it')
+  await expect(page.locator('.menu a.active')).toHaveText('Formazione')
+
+  await page.locator('.lang a', { hasText: 'DE' }).click()
+  await expect(page).toHaveURL(/\/de\/training\.html$/)
+  await expect(page.locator('html')).toHaveAttribute('lang', 'de')
+  await expect(page.locator('.menu a.active')).toHaveText('Training')
+
+  await page.locator('.menu a', { hasText: 'Bibliothek' }).click()
+  await expect(page).toHaveURL(/\/de\/library\.html$/)
+  const handwerkChip = page.locator('codin-library').locator('.chip', { hasText: 'Handwerk' })
+  await handwerkChip.click()
+  const items = page.locator('codin-library').locator('.book-item')
+  await expect(items).toHaveCount(3)
+
+  const coverLoaded = await items.first().locator('img.book-cover').evaluate((img) => img.complete && img.naturalWidth > 0)
+  expect(coverLoaded).toBe(true)
+
+  await page.locator('.lang a', { hasText: 'EN' }).click()
+  await expect(page).toHaveURL(/\/library\.html$/)
+  await expect(page.locator('html')).toHaveAttribute('lang', 'en')
+})
+
+test('llms.txt, llms-full.txt, sitemap.xml, and 404.html are generated cleanly', async ({ request }) => {
+  const llms = await request.get('/llms.txt')
+  expect(llms.ok()).toBe(true)
+  expect(await llms.text()).toContain('# codin.gg')
+
+  const llmsFull = await request.get('/llms-full.txt')
+  expect(llmsFull.ok()).toBe(true)
+  expect(await llmsFull.text()).toContain('The Pragmatic Programmer')
+
+  const sitemap = await request.get('/sitemap.xml')
+  expect(sitemap.ok()).toBe(true)
+  const sitemapXml = await sitemap.text()
+  expect(sitemapXml).toContain('https://codin.gg/it/identity.html')
+  expect(sitemapXml).toContain('https://codin.gg/de/identity.html')
+
+  const notFound = await request.get('/404.html')
+  expect(notFound.ok()).toBe(true)
+  expect(await notFound.text()).toContain('× 404')
+})

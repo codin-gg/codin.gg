@@ -17,7 +17,7 @@ const MIME = {
 
 createServer(async (req, res) => {
   const urlPath = req.url.split('?')[0]
-  const relPath = urlPath === '/' ? '/index.html' : urlPath
+  const relPath = urlPath.endsWith('/') ? `${urlPath}index.html` : urlPath
   const safePath = join(process.cwd(), 'dist', normalize(relPath))
   try {
     const data = await readFile(safePath)

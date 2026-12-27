@@ -1,0 +1,41 @@
+{
+  "en": {
+    "defaultDescription": "codin.gg - an invite-only collective of independent senior software engineers building simple, durable, and reliable software.",
+    "logoAlt": "codin.gg logo",
+    "nav": {
+      "home": "Home",
+      "identity": "Identity",
+      "software": "Software",
+      "training": "Training",
+      "events": "Events",
+      "library": "Library",
+      "privacy": "Privacy"
+    }
+  },
+  "it": {
+    "defaultDescription": "codin.gg - un collettivo su invito di ingegneri del software senior indipendenti che progettano software semplice, durevole e affidabile.",
+    "logoAlt": "logo codin.gg",
+    "nav": {
+      "home": "Home",
+      "identity": "Identità",
+      "software": "Software",
+      "training": "Formazione",
+      "events": "Eventi",
+      "library": "Libreria",
+      "privacy": "Privacy"
+    }
+  },
+  "de": {
+    "defaultDescription": "codin.gg - ein kuratiertes Kollektiv unabhängiger Senior Software Engineers für einfache, langlebige und zuverlässige Software.",
+    "logoAlt": "codin.gg Logo",
+    "nav": {
+      "home": "Home",
+      "identity": "Identität",
+      "software": "Software",
+      "training": "Training",
+      "events": "Events",
+      "library": "Bibliothek",
+      "privacy": "Datenschutz"
+    }
+  }
+}

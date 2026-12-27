@@ -1,3 +1,66 @@
+const UI_STRINGS = {
+  en: {
+    searchPlaceholder: 'Search title, author, or category...',
+    sortAria: 'Sort books',
+    categoriesAria: 'Book categories',
+    newest: 'Newest First',
+    oldest: 'Oldest First',
+    rating: 'Highest Rated',
+    all: 'All',
+    loading: 'Loading library data...',
+    empty: 'No books found matching your search.',
+    by: 'by',
+    starsAria: (r) => `${r} out of 5 stars`,
+    categories: {}
+  },
+  it: {
+    searchPlaceholder: 'Cerca titolo, autore o categoria...',
+    sortAria: 'Ordina libri',
+    categoriesAria: 'Categorie libri',
+    newest: 'Più recenti',
+    oldest: 'Meno recenti',
+    rating: 'Più votati',
+    all: 'Tutti',
+    loading: 'Caricamento libreria...',
+    empty: 'Nessun libro trovato per questa ricerca.',
+    by: 'di',
+    starsAria: (r) => `${r} su 5 stelle`,
+    categories: {
+      Craftsmanship: 'Artigianato',
+      'Agile & XP': 'Agile & XP',
+      Architecture: 'Architettura',
+      'Engineering Culture': 'Cultura Ingegneristica',
+      'Culture & Philosophy': 'Cultura & Filosofia',
+      'Consulting & Strategy': 'Consulenza & Strategia',
+      'Systems Thinking': 'Pensiero Sistemico',
+      'Languages & Systems': 'Linguaggi & Sistemi'
+    }
+  },
+  de: {
+    searchPlaceholder: 'Titel, Autor oder Kategorie suchen...',
+    sortAria: 'Bücher sortieren',
+    categoriesAria: 'Buchkategorien',
+    newest: 'Neueste zuerst',
+    oldest: 'Älteste zuerst',
+    rating: 'Beste Bewertung',
+    all: 'Alle',
+    loading: 'Bibliothek wird geladen...',
+    empty: 'Keine Bücher für diese Suche gefunden.',
+    by: 'von',
+    starsAria: (r) => `${r} von 5 Sternen`,
+    categories: {
+      Craftsmanship: 'Handwerk',
+      'Agile & XP': 'Agile & XP',
+      Architecture: 'Architektur',
+      'Engineering Culture': 'Engineering-Kultur',
+      'Culture & Philosophy': 'Kultur & Philosophie',
+      'Consulting & Strategy': 'Beratung & Strategie',
+      'Systems Thinking': 'Systemdenken',
+      'Languages & Systems': 'Sprachen & Systeme'
+    }
+  }
+}
+
 class CodinLibrary extends HTMLElement {
   constructor () {
     super()
@@ -5,23 +68,41 @@ class CodinLibrary extends HTMLElement {
     this.allBooks = []
     this.filteredBooks = []
     this.activeCategory = 'all'
+    this.lang = 'en'
+  }
+
+  t () {
+    return UI_STRINGS[this.lang] || UI_STRINGS.en
+  }
+
+  translateCategory (cat) {
+    return this.t().categories[cat] || cat
+  }
+
+  getBookNotes (book) {
+    if (this.lang === 'it' && book.notes_it) return book.notes_it
+    if (this.lang === 'de' && book.notes_de) return book.notes_de
+    return book.notes
   }
 
   async connectedCallback () {
+    this.lang = document.documentElement.lang || 'en'
+    this.base = this.getAttribute('base') || ''
+    const ui = this.t()
     const embedded = document.getElementById('library-data')
     const source = this.getAttribute('data')
 
     this.shadowRoot.innerHTML = this.getStyles() + `
       <div class="toolbar">
-        <input type="text" id="searchInput" placeholder="Search title, author, or category...">
-        <select id="sortSelect" aria-label="Sort books">
-          <option value="newest">Newest First</option>
-          <option value="oldest">Oldest First</option>
-          <option value="rating">Highest Rated</option>
+        <input type="text" id="searchInput" placeholder="${ui.searchPlaceholder}">
+        <select id="sortSelect" aria-label="${ui.sortAria}">
+          <option value="newest">${ui.newest}</option>
+          <option value="oldest">${ui.oldest}</option>
+          <option value="rating">${ui.rating}</option>
         </select>
       </div>
-      <div id="categories" class="categories" role="tablist" aria-label="Book categories"></div>
-      <div id="grid" class="grid"><p style="opacity: 0.5;">Loading library data...</p></div>
+      <div id="categories" class="categories" role="tablist" aria-label="${ui.categoriesAria}"></div>
+      <div id="grid" class="grid"><p style="opacity: 0.5;">${ui.loading}</p></div>
     `
 
     this.shadowRoot.getElementById('searchInput').addEventListener('input', () => this.applyFilters())
@@ -43,13 +124,14 @@ class CodinLibrary extends HTMLElement {
   }
 
   renderCategories () {
+    const ui = this.t()
     const container = this.shadowRoot.getElementById('categories')
     const categories = [...new Set(this.allBooks.map((b) => b.category).filter(Boolean))]
     if (categories.length === 0) return
 
     const chips = ['all', ...categories]
     container.innerHTML = chips.map((cat) => {
-      const label = cat === 'all' ? `All (${this.allBooks.length})` : cat
+      const label = cat === 'all' ? `${ui.all} (${this.allBooks.length})` : this.translateCategory(cat)
       const active = this.activeCategory === cat ? ' active' : ''
       return `<button type="button" class="chip${active}" data-category="${cat}">${label}</button>`
     }).join('')
@@ -69,10 +151,12 @@ class CodinLibrary extends HTMLElement {
 
     this.filteredBooks = this.allBooks.filter((book) => {
       const matchesCategory = this.activeCategory === 'all' || book.category === this.activeCategory
+      const localizedCat = book.category ? this.translateCategory(book.category).toLowerCase() : ''
       const matchesQuery =
         book.title.toLowerCase().includes(query) ||
         book.author.toLowerCase().includes(query) ||
-        (book.category && book.category.toLowerCase().includes(query))
+        (book.category && book.category.toLowerCase().includes(query)) ||
+        localizedCat.includes(query)
       return matchesCategory && matchesQuery
     })
 
@@ -99,28 +183,36 @@ class CodinLibrary extends HTMLElement {
     })
   }
 
+  resolveImage (src) {
+    if (!src) return 'data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs='
+    if (src.startsWith('http') || src.startsWith('/') || src.startsWith('data:')) return src
+    return `${this.base}${src}`
+  }
+
   renderGrid () {
+    const ui = this.t()
     const grid = this.shadowRoot.getElementById('grid')
 
     if (this.filteredBooks.length === 0) {
-      grid.innerHTML = '<p style="opacity: 0.5;">No books found matching your search.</p>'
+      grid.innerHTML = `<p style="opacity: 0.5;">${ui.empty}</p>`
       return
     }
 
     grid.innerHTML = this.filteredBooks.map((book) => {
       const stars = book.rating ? '★'.repeat(book.rating) + '☆'.repeat(5 - book.rating) : ''
       const amazonUrl = book?.affiliate?.amazon && book.affiliate.amazon !== '#' ? book.affiliate.amazon : null
+      const notes = this.getBookNotes(book)
       return `
         <div class="book-item">
-          <img src="${book.image || 'data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs='}" alt="${book.title}" width="90" height="135" loading="lazy" decoding="async" class="book-cover" onerror="this.style.opacity='0.2'">
+          <img src="${this.resolveImage(book.image)}" alt="${book.title}" width="90" height="135" loading="lazy" decoding="async" class="book-cover" onerror="this.style.opacity='0.2'">
           <div class="book-info">
             <div class="book-meta">
-              <span class="book-category">${book.category || 'Engineering'}</span>
-              ${stars ? `<span class="book-stars" aria-label="${book.rating} out of 5 stars">${stars}</span>` : ''}
+              <span class="book-category">${this.translateCategory(book.category || 'Engineering')}</span>
+              ${stars ? `<span class="book-stars" aria-label="${ui.starsAria(book.rating)}">${stars}</span>` : ''}
             </div>
             <h3 class="book-title">${book.title}</h3>
-            <p class="book-author">by ${book.author}</p>
-            ${book?.notes ? `<p class="book-notes">"${book.notes}"</p>` : ''}
+            <p class="book-author">${ui.by} ${book.author}</p>
+            ${notes ? `<p class="book-notes">"${notes}"</p>` : ''}
             ${amazonUrl ? `<a href="${amazonUrl}" target="_blank" rel="noopener noreferrer" class="book-link">View on Amazon ↗</a>` : ''}
           </div>
         </div>
