@@ -63,21 +63,24 @@ We sell outcomes rather than hours, partnering with startups and product teams a
 
 ### Public Infrastructure
 
-Part of our public infrastructure is currently under maintenance.
-
-- `stun.codin.gg`: High-availability STUN server for NAT traversal in peer-to-peer and decentralized applications.
-- `webrtc.codin.gg`: Lightweight WebSocket signaling broker for direct WebRTC handshakes.
-- `ipfs.codin.gg`: Rate-limited public gateway keeping decentralized content accessible.
-- `nostr.codin.gg`: Fast relay supporting cryptographic, decentralized social protocols.
-- `mqtt.codin.gg`: Open low-latency broker for IoT hardware telemetry testing.
-- `analytics.codin.gg`: Cookie-less, GDPR-compliant collector showing business metrics require zero user tracking.
-- `finance.codin.gg` (https://codin-gg.github.io/finance.codin.gg/): Database-free cryptocurrency dataset compiled via GitHub Actions with native JSON, CSV, and XML feeds for Google Sheets.
+- `status.codin.gg` (https://status.codin.gg): Git-governed, zero-dependency status registry, multi-protocol probe engine (HTTPS, TLS, TCP, WebSocket, DNS, UDP STUN), SVG sparkline badge generator, and Atom incident syndicator running on GitHub Pages.
+- `drift.codin.gg` (https://drift.codin.gg): Stateless watcher tracking silent Terms of Service, AI data-training policy, and pricing quota edits across developer platforms with word-level Myers diffs, SHA-256 Merkle logs, and Atom/JSON feeds.
+- `cron.codin.gg` (https://cron.codin.gg): Git-governed `workflow_dispatch` cron scheduler and public lateness telemetry registry bypassing GitHub Actions' dropped scheduled queues at zero database cost.
+- `finance.codin.gg` (https://finance.codin.gg): Database-free cryptocurrency market dataset compiled daily via GitHub Actions with native JSON and CSV feeds for Google Sheets and RSS readers.
+- `exif.codin.gg` (coming soon): Air-gapped client-side forensic inspector and lossless scrubber stripping JPEG, PNG, and WebP metadata and hidden `IFD1` ghost thumbnails without pixel re-encoding.
+- `blur.codin.gg` (coming soon): Air-gapped clipboard screenshot PII redactor with irreversible blackout, pixelation, and zero-bleed blur kernels gated on export by zero-EXIF verification.
 
 ### Open Source Ecosystem
 
-- `npmjs.com/org/quecto` (https://github.com/ivoputzer/quecto-node): Zero-dependency Node.js utilities capped at 100 lines per module, built on native ECMAScript APIs to keep dependency trees flat.
-- `npmjs.com/package/testbump` (https://github.com/ivoputzer/testbump): Deterministic semantic versioning without AST parsing or dependency sprawl, calculating version bumps directly from test suite contracts.
-- `npmjs.com/package/mlx-node` (https://github.com/ivoputzer/mlx-node): Native Node.js bindings for Apple's MLX framework to run Large Language Models and AI agents locally on Apple Silicon.
+- `@dgram/*` (https://github.com/codin-gg/dgram | https://www.npmjs.com/org/dgram): Zero-dependency userland datagram and WebRTC protocol stack (`sdp`, `stun`, `turn`, `ice`, `dtls`, `srtp`, `sctp`, `rtc`) built directly on `node:dgram` and `node:crypto` without C++ addons or `node-gyp`.
+- `@codin-gg/ctx` (https://github.com/codin-gg/ctx | https://www.npmjs.com/package/@codin-gg/ctx): Deterministic, nonce-framed repository packer and safe LLM response unpacker for clipboard workflows, immune to Markdown fence corruption and shell execution.
+- `tz60` (https://github.com/codin-gg/tz60 | https://www.npmjs.com/package/tz60): Zero-dependency IANA time zones, RFC 9557 timestamps, ISO-8601 durations, DST-safe 5/6-field cron, and RFC 5545 `RRULE` engine powered by V8 `Intl` tables without bundled `tzdata`.
+- `edssh` (https://github.com/codin-gg/edssh | https://www.npmjs.com/package/edssh): Zero-dependency, modern-ciphers-only SSH-2.0 (`curve25519-sha256`, `ssh-ed25519`, `aes256-gcm`) and jailed SFTP v3 client and server for Node.js.
+- `zp64` (https://github.com/codin-gg/zp64 | https://www.npmjs.com/package/zp64): Zero-dependency single-pass streaming ZIP64 and POSIX PAX / GNU TAR & `.tar.gz` reader and writer hardened against path traversal and archive bombs.
+- `mq5` (https://github.com/codin-gg/mq5): Zero-dependency OASIS MQTT 5.0 wire codec, streaming parser, client, in-memory broker, and WebSocket subprotocol adapter verified against Eclipse Mosquitto.
+- `@quecto/*` (https://github.com/ivoputzer/quecto-node | https://www.npmjs.com/org/quecto): Zero-dependency Node.js utilities capped at 100 lines per module, built on native ECMAScript APIs to keep dependency trees flat.
+- `testbump` (https://github.com/ivoputzer/testbump | https://www.npmjs.com/package/testbump): Deterministic semantic versioning without AST parsing or dependency sprawl, calculating version bumps directly from test suite contracts.
+- `mlx-node` (https://github.com/ivoputzer/mlx-node | https://www.npmjs.com/package/mlx-node): Native Node.js bindings for Apple's MLX framework to run Large Language Models and AI agents locally on Apple Silicon.
 
 ---
 

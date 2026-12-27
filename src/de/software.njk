@@ -27,24 +27,31 @@ description: Produktentwicklung, Architektur-Sanierung, Zusammenarbeit im Team, 
   <hr>
   <h2>Öffentliche Infrastruktur</h2>
   <p>Ein Teil unserer Zeit fließt zurück in das offene Ökosystem, auf dem unsere Arbeit aufbaut. Zwischen Kundenprojekten betreiben wir frei zugängliche Dienste.</p>
-  <blockquote><strong>Hinweis</strong>Teile unserer öffentlichen Infrastruktur befinden sich derzeit in Wartung.</blockquote>
   <ul>
-    <li><span>stun.codin.gg</span> - hochverfügbarer STUN-Server für zuverlässiges NAT-Traversal in Peer-to-Peer-Netzwerken.</li>
-    <li><span>webrtc.codin.gg</span> - schlanker WebSocket-Broker für direktes WebRTC-Signaling.</li>
-    <li><span>ipfs.codin.gg</span> - öffentliches Gateway mit Rate-Limit für dezentral gehostete Webinhalte.</li>
-    <li><span>nostr.codin.gg</span> - schnelles Relay für kryptografisch signierte, dezentrale soziale Protokolle.</li>
-    <li><span>mqtt.codin.gg</span> - offener Broker mit niedriger Latenz für IoT-Tests und Hardware-Telemetrie.</li>
-    <li><span>analytics.codin.gg</span> - cookiefreier, DSGVO-konformer Collector für anonyme Nutzungsmetriken.</li>
-    <li><a href="https://codin-gg.github.io/finance.codin.gg/">finance.codin.gg</a> - datenbankfreier Kryptowährungs-Datensatz, vollständig über GitHub Actions kompiliert und als JSON-, CSV- sowie XML-API für Google Sheets abrufbar.</li>
-    <li><strong class="muted">Weitere Dienste folgen...</strong></li>
+    <li><a href="https://status.codin.gg">status.codin.gg</a> - Git-gesteuertes Status-Register ohne Abhängigkeiten mit Multi-Protokoll-Probes (HTTPS, TLS, TCP, WebSocket, DNS, UDP STUN), SVG-Sparkline-Badges und Atom-Incident-Feeds auf GitHub Pages.</li>
+    <li><a href="https://drift.codin.gg">drift.codin.gg</a> - zustandsloser Wächter für stille Änderungen an Nutzungsbedingungen, KI-Trainingsrichtlinien und Preislimits großer Entwicklerplattformen mit wortgenauen Myers-Diffs, SHA-256-Merkle-Log und Atom/JSON-Feeds.</li>
+    <li><a href="https://cron.codin.gg">cron.codin.gg</a> - Git-gesteuerter <code>workflow_dispatch</code>-Cron-Scheduler samt öffentlicher Verspätungs-Telemetrie, der verworfene GitHub-Actions-Zeitpläne ganz ohne Datenbank umgeht.</li>
+    <li><a href="https://finance.codin.gg">finance.codin.gg</a> - datenbankfreier Kryptowährungs-Datensatz, täglich über GitHub Actions kompiliert und als JSON- sowie CSV-Feed für Google Sheets und RSS-Reader abrufbar.</li>
+    <li><span>exif.codin.gg</span> <span class="tag">in Kürze</span> - vollständig clientseitiger, vom Netz isolierter Metadaten-Prüfer und verlustfreier Bereiniger für JPEG, PNG und WebP inklusive versteckter <code>IFD1</code>-Vorschaubilder ohne Pixel-Neukodierung.</li>
+    <li><span>blur.codin.gg</span> <span class="tag">in Kürze</span> - clientseitiges Schwärzungs-Werkzeug für sensible Daten in Zwischenablage-Screenshots mit nicht rekonstruierbaren Blackout-, Pixel- und Blur-Filtern sowie automatischer Null-EXIF-Prüfung beim Export.</li>
+    <!-- <li><a href="https://stun.codin.gg">stun.codin.gg</a> - hochverfügbarer RFC-5389-STUN-Server für zuverlässiges NAT-Traversal in Peer-to-Peer-Netzwerken.</li> -->
+    <!-- <li><a href="https://webrtc.codin.gg">webrtc.codin.gg</a> - schlanker WebSocket-Broker für direktes WebRTC-Signaling.</li> -->
+    <!-- <li><a href="https://ipfs.codin.gg">ipfs.codin.gg</a> - öffentliches Gateway mit Rate-Limit für dezentral gehostete Webinhalte.</li> -->
+    <!-- <li><a href="https://nostr.codin.gg">nostr.codin.gg</a> - schnelles Relay für kryptografisch signierte, dezentrale soziale Protokolle.</li> -->
+    <!-- <li><a href="https://mqtt.codin.gg">mqtt.codin.gg</a> - offener Broker mit niedriger Latenz für IoT-Tests und Hardware-Telemetrie.</li> -->
   </ul>
   <hr>
   <h2>Open-Source-Ökosystem</h2>
   <ul>
-    <li><a href="https://github.com/ivoputzer/quecto-node">npmjs.com/org/quecto</a> - Abhängigkeitsfreie Node.js-Module mit maximal 100 Zeilen Code pro Paket, aufgebaut auf nativen ECMAScript-APIs für flache Dependency-Bäume.</li>
-    <li><a href="https://github.com/ivoputzer/testbump">npmjs.com/package/testbump</a> - Deterministisches Semantic Versioning ohne AST-Parsing: Versionssprünge berechnen sich direkt aus den Verträgen deiner Test-Suite.</li>
-    <li><a href="https://github.com/ivoputzer/mlx-node">npmjs.com/package/mlx-node</a> - Native Node.js-Bindings für Apples MLX-Framework zur lokalen Ausführung von Sprachmodellen und KI-Agenten auf Apple Silicon.</li>
-    <li><strong class="muted">Weitere Projekte folgen...</strong></li>
+    <li><a href="https://github.com/codin-gg/dgram">@dgram/*</a> (<a href="https://www.npmjs.com/org/dgram">npm</a>) - abhängigkeitsfreier Userland-Datagramm- und WebRTC-Protokoll-Stack (<code>sdp</code>, <code>stun</code>, <code>turn</code>, <code>ice</code>, <code>dtls</code>, <code>srtp</code>, <code>sctp</code>, <code>rtc</code>) direkt auf <code>node:dgram</code> und <code>node:crypto</code>, ganz ohne C++-Addons oder <code>node-gyp</code>.</li>
+    <li><a href="https://github.com/codin-gg/ctx">@codin-gg/ctx</a> (<a href="https://www.npmjs.com/package/@codin-gg/ctx">npm</a>) - deterministischer, Nonce-gerahmter Repository-Packer und sicherer Entpacker für LLM-Antworten über die Zwischenablage, geschützt gegen kaputte Markdown-Fences und Shell-Ausführung.</li>
+    <li><a href="https://github.com/codin-gg/tz60">tz60</a> (<a href="https://www.npmjs.com/package/tz60">npm</a>) - abhängigkeitsfreie IANA-Zeitzonen, RFC-9557-Zeitstempel, ISO-8601-Dauern, Zeitumstellungs-sicheres 5/6-Feld-Cron und RFC-5545-<code>RRULE</code>-Engine auf Basis der V8-<code>Intl</code>-Tabellen ohne gebündelte <code>tzdata</code>.</li>
+    <li><a href="https://github.com/codin-gg/edssh">edssh</a> (<a href="https://www.npmjs.com/package/edssh">npm</a>) - abhängigkeitsfreier SSH-2.0- und chroot-isolierter SFTP-v3-Client und -Server für Node.js, beschränkt auf moderne Kryptografie (<code>curve25519-sha256</code>, <code>ssh-ed25519</code>, <code>aes256-gcm</code>).</li>
+    <li><a href="https://github.com/codin-gg/zp64">zp64</a> (<a href="https://www.npmjs.com/package/zp64">npm</a>) - abhängigkeitsfreier Single-Pass-Streaming-Leser und -Schreiber für ZIP64 sowie POSIX-PAX- / GNU-TAR und <code>.tar.gz</code> mit integriertem Schutz gegen Path-Traversal und Archiv-Bomben.</li>
+    <li><a href="https://github.com/codin-gg/mq5">mq5</a><!-- (<a href="https://www.npmjs.com/package/mq5">npm</a>) --> - abhängigkeitsfreier OASIS-MQTT-5.0-Wire-Codec, Streaming-Parser, Client, In-Memory-Broker und WebSocket-Adapter, getestet gegen Eclipse Mosquitto.</li>
+    <li><a href="https://github.com/ivoputzer/quecto-node">@quecto/*</a> (<a href="https://www.npmjs.com/org/quecto">npm</a>) - abhängigkeitsfreie Node.js-Module mit maximal 100 Zeilen Code pro Paket, aufgebaut auf nativen ECMAScript-APIs für flache Dependency-Bäume.</li>
+    <li><a href="https://github.com/ivoputzer/testbump">testbump</a> (<a href="https://www.npmjs.com/package/testbump">npm</a>) - deterministisches Semantic Versioning ohne AST-Parsing: Versionssprünge berechnen sich direkt aus den Verträgen deiner Test-Suite.</li>
+    <li><a href="https://github.com/ivoputzer/mlx-node">mlx-node</a> (<a href="https://www.npmjs.com/package/mlx-node">npm</a>) - native Node.js-Bindings für Apples MLX-Framework zur lokalen Ausführung von Sprachmodellen und KI-Agenten auf Apple Silicon.</li>
   </ul>
   <hr>
   <h4>Ein Projekt geplant?</h4>

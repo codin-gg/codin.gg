@@ -415,6 +415,14 @@ blockquote strong {
   color: var(--text-muted);
 }
 
+li .tag {
+  font-size: 0.68rem;
+  line-height: 1.4;
+  padding: 1px 7px;
+  margin: 0 3px;
+  vertical-align: baseline;
+}
+
 .logo {
   font-size: 2.5rem;
   font-weight: 900;

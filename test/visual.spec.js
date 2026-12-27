@@ -64,6 +64,8 @@ test('home design tokens and game-of-life canvas are intact', async ({ page, vie
   await page.addInitScript(DETERMINISTIC_INIT)
   await page.goto('/index.html', { waitUntil: 'networkidle' })
 
+  await expect(page.locator('meta[name="generator"]')).toHaveAttribute('content', /^Eleventy/)
+
   const tokens = await page.evaluate(() => {
     const body = getComputedStyle(document.body)
     const cta = getComputedStyle(document.querySelector('.cta'))
